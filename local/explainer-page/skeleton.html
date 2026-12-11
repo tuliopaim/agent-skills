@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TITLE</title>
+<style>
+/*PAGE_CSS*/
+</style></head>
+<body>
+
+<!-- HERO: the answer first, then 3-4 stat tiles. Mark the one number that matters with .win -->
+<header class="hero"><div class="wrap">
+  <div class="kicker">Project · updated YYYY-MM-DD</div>
+  <h1>TITLE</h1>
+  <p class="lead">One or two sentences with the <b>answer</b>: the problem, what we did, the headline number.</p>
+  <div class="stats">
+    <div class="stat"><div class="n">1.0M</div><div class="l">what the number counts, in plain words</div></div>
+    <div class="stat win"><div class="n">1,012</div><div class="l">the number that matters</div></div>
+  </div>
+</div></header>
+
+<!-- NAV: one link per section; the script below marks the section in view -->
+<nav class="top"><div class="wrap">
+  <a href="#today"><span class="num">1</span>Today</a>
+  <a href="#improved"><span class="num">2</span>What we changed</a>
+  <a href="#next"><span class="num">3</span>What's next</a>
+</div></nav>
+
+<section class="part" id="today"><div class="wrap">
+  <h2>1 · Today</h2>
+  <p class="intro">One sentence: what this section shows.</p>
+
+  <!-- FLOW: one real case end to end. .bad / .good / .new / .ext colour a step; .arr is the arrow -->
+  <h3>One case, the way it works today</h3>
+  <p class="sub">Set the scene in one line.</p>
+  <div class="flow">
+    <div class="step"><b>Input</b>made-up example</div>
+    <div class="arr">→</div>
+    <div class="step bad"><b>Outcome</b>what goes wrong</div>
+  </div>
+
+  <!-- TILES: counts, each with a plain label -->
+  <div class="stats" style="margin-top:12px">
+    <div class="stat"><div class="n">16.5M</div><div class="l">label</div></div>
+  </div>
+
+  <!-- BARS: one bar per row. data-tip shows the exact value on hover; .f.m is a muted bar -->
+  <div class="card chart" style="margin-top:14px">
+    <h4>Chart title as a question or a claim</h4>
+    <p class="cap">What is counted, and over what.</p>
+    <div class="bars">
+      <span class="k">Row label</span><span class="t" data-tip="exact value"><span class="f" style="width:62%"></span><span class="v">627,887</span></span>
+      <span class="k">Muted row</span><span class="t"><span class="f m" style="width:31%"></span><span class="v">313,385</span></span>
+    </div>
+  </div>
+</div></section>
+
+<section class="part" id="improved"><div class="wrap">
+  <h2>2 · What we changed</h2>
+  <p class="intro">One sentence.</p>
+
+  <!-- TIMELINE: one row per date; chips link to the cards below. --g is the group colour -->
+  <div class="groups"><span style="--g:var(--c1)">Group A</span><span style="--g:var(--c2)">Group B</span></div>
+  <div class="tl">
+    <div class="day"><div class="date">10-15</div><div class="rail"></div><div class="items">
+      <a href="#r-one" style="--g:var(--c1)">Change name <i>v3</i></a></div></div>
+    <div class="day"><div class="date">10-16</div><div class="rail"></div><div class="items">
+      <a href="#r-two" style="--g:var(--c2)">Other change <i>v4</i></a>
+      <span class="ms">· milestone text</span></div></div>
+  </div>
+
+  <!-- HOW TO READ EXAMPLES: show once, above the first group -->
+  <div class="signs" style="margin-top:22px">How to read the examples:
+    <span><span class="sign y">=</span>same</span><span><span class="sign n">≠</span>different</span><span><span class="sign z">0</span>counts neither way</span><span><mark>highlight</mark> what differs</span>
+  </div>
+
+  <!-- GROUP: heading, one sentence, mini timeline, then rule cards in an equal-height grid -->
+  <div class="group" style="--g:var(--c1)">
+    <div class="ghead"><h3>Group A: the idea in a few words</h3></div>
+    <p class="sub">Why this group exists, in one sentence.</p>
+    <div class="mini"><span><b>v3</b>10-15</span><span><b>v4</b>10-16</span></div>
+    <div class="grid2">
+      <div class="card rule" id="r-one">
+        <h4>Rule name</h4>
+        <div class="tags"><span class="tag">v3 · 10-15</span><span class="tag e2">shipped</span></div>
+        <!-- EXAMPLES: Input | sign | Existing. Wrap what differs in <mark>. Made-up values only. -->
+        <div class="exs">
+          <div class="ex"><div class="side"><span class="who">Import</span>10 <mark>North</mark> Elm</div><span class="sign y">=</span><div class="side"><span class="who">Existing</span>10 <mark>N</mark> Elm</div></div>
+          <div class="ex"><div class="side"><span class="who">Import</span>10 Elm St</div><span class="sign n">≠</span><div class="side"><span class="who">Existing</span>10 Elm Ave</div><p class="why">why it is different</p></div>
+        </div>
+        <p class="impact"><b>Effect:</b> the measured result, one line.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- STACKED BAR + LEGEND: parts of a whole. flex = the count -->
+  <h3>What it adds up to</h3>
+  <div class="card" style="margin-top:12px">
+    <div class="stack" role="img" aria-label="Outcomes">
+      <div style="--sw:var(--s1);flex:840" data-tip="Same: 840">Same · 84%</div>
+      <div style="--sw:var(--s2);flex:100" data-tip="Better: 100"></div>
+      <div style="--sw:var(--s3);flex:60" data-tip="Review: 60"></div>
+    </div>
+    <div class="legend">
+      <div class="it" style="--sw:var(--s1)"><div class="n">840</div><b>Same</b><span>one line of meaning</span></div>
+      <div class="it" style="--sw:var(--s2)"><div class="n">100</div><b>Better</b><span>one line of meaning</span></div>
+      <div class="it" style="--sw:var(--s3)"><div class="n">60</div><b>Review</b><span>one line of meaning</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="part" id="next"><div class="wrap">
+  <h2>3 · What's next</h2>
+  <ol class="next">
+    <li><div><b>Next step</b><span>One sentence: what, and what it unlocks.</span></div></li>
+  </ol>
+
+  <!-- GLOSSARY: only words a new reader would trip on -->
+  <details class="words"><summary>Words used here</summary>
+    <dl class="gl"><dt>Term</dt><dd>One-line meaning.</dd></dl>
+  </details>
+
+  <footer>All examples are made up. Where each number comes from, and its date.</footer>
+</div></section>
+
+<script>
+// Highlight the nav link of the section in view.
+var links = document.querySelectorAll('nav.top a');
+var io = new IntersectionObserver(function (es) {
+  es.forEach(function (e) {
+    if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); });
+  });
+}, { rootMargin: '-45% 0px -50% 0px' });
+document.querySelectorAll('section.part').forEach(function (s) { io.observe(s); });
+</script>
+</body></html>
